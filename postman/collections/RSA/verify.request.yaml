@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/rsa/verify?Content-Type=application/json"
+method: POST
+queryParams:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"message\": \"HUTECH University\",\r
+
+    \    \"signature\": \"3913fc6c1d513c7f26c79ddf05c584d81f9fce33f7118f70ba7468f93177abce85732451115a9670d9f72512e38f7878080e1e862bdfb9dde1fb5868f06a8a53136c418759d65c4aaf37474822d8e97e7e2e05273eb8fcefd6208f06d7d34f534abe5ddc79bd08e210813560e44789028fdc87c82607c02c9d7cf00befbbdf72b2782e1cacfba49df92860bd9a13a6d7fba54a90ff51cd4f1a2cba07ece31cc7829598a144e6cce7dd9692c3db4d5e1b483083a77e7605935f82da2217cc8d7e3373d9fcb543f309c0dc7f7ce9842013ee849fae3b2742891832185f5429563da202edff9c2fd9b02169a9798d96314aac1987e0bfa43f2f5f84d3192527d5d6\"\r
+
+    }"
+order: 5000
